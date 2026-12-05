@@ -1,34 +1,20 @@
-# 👨‍💻 Almujtaba | Python Developer & Cybersecurity Enthusiast
+# 👨‍💻 ALMUJTABA | Python Developer & Cybersecurity Enthusiast
 
-\<div align="center">
+![Hello Coders](https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true)
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+Developer+%F0%9F%90%8D;Web+Application+Security+%F0%9F%94%90;Electrical+Engineering+Graduate+%E2%9A%A1;Arch+Linux+Enthusiast+%F0%9F%90%A7;Building+NEXUS+%F0%9F%9A%80](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Python+Developer+%F0%9F%90%8D;Web+Application+Security+%F0%9F%94%90;Electrical+Engineering+Graduate+%E2%9A%A1;Arch+Linux+Enthusiast+%F0%9F%90%A7;Building+NEXUS+%F0%9F%9A%80)" alt="Typing SVG"/>
-
-\<br>
-
-\<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true)" width="55%" alt="Hello Coders"/>
-
-\<br>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Web+Application+PenTester+%F0%9F%94%90;Arch+Linux+Enthusiast+%F0%9F%90%A7;Building+NEXUS+%E2%9A%A1)
 
 **💻 Web Applications PenTester**
 
-**🐍 Python Developer**
-
 **🐧 Arch BTW**
+
+**🎯 Python Developer**
 
 **🎓 Electrical & Electronic Engineering Graduate**
 
-\<br>
-
-\<a href="[https://wa.me/249962625645](https://wa.me/249962625645)"> \<img src="[https://img.shields.io/badge/WhatsApp-Contact_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Contact_Me-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/> \</a>
-
-
-
-\</div>
-
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
 ```python
 class Almujtaba:
@@ -36,19 +22,17 @@ class Almujtaba:
     def __init__(self):
         self.name = "Almujtaba"
         self.education = "Electrical & Electronic Engineering"
-        self.specialization = "Control Engineering"
-        self.role = "Python Developer"
-        self.programming_language = "Python"
-        self.os = "Arch Linux 🐧"
+        self.department = "Control Engineering"
+        self.language = "Python"
+        self.os = "Arch Linux"
+        self.current_project = "NEXUS"
 
         self.interests = [
             "Cybersecurity",
             "Web Application Security",
             "Penetration Testing",
-            "Software Development"
+            "Python Development"
         ]
-
-        self.current_project = "NEXUS"
 
     def motto(self):
         return "Learn, Build, Improve!"
@@ -57,90 +41,76 @@ me = Almujtaba()
 ```
 
 - 🎓 Graduate of Electrical & Electronic Engineering – Control Department.
-- 🐍 Learning and building software with Python.
-- 🔐 Interested in Web Application Security and Penetration Testing.
-- 🐧 Arch Linux enthusiast and terminal lover.
-- ⚡ Currently developing **NEXUS**.
-- 📚 Always learning, experimenting, and improving.
+- 🐍 Python Developer.
+- 🔐 Interested in Web Application Penetration Testing.
+- 🐧 Arch Linux enthusiast.
+- ⚡ Currently building NEXUS.
+- 🚀 Always learning and exploring new technologies.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-### 🐍 Programming Language
+### Programming Language
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+### Cybersecurity Tools
 
-### 🔐 Cybersecurity Interests
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
 
+### Operating System
 
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+### Development Tools
 
-\
-
-
-### 🐧 Operating Systems
-
-
-\
-
-
-### ⚙️ Development Environment
-
-
-\
-
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 🚀 Featured Project
 
-\<div align="center">
+### ⚡ NEXUS
 
-# ⚡ NEXUS
+**Python Reconnaissance & Cybersecurity Toolkit**
 
-### Python-Powered Reconnaissance Toolkit
+NEXUS is an ongoing Python project focused on building a practical reconnaissance toolkit with a terminal-based interface.
 
-Building a practical cybersecurity and reconnaissance tool with a terminal-oriented workflow.
+**Project Goals:**
 
-**Focus:**
+- 🔍 Automate reconnaissance tasks.
+- ⚙️ Build modular Python tools.
+- 🖥️ Create an interactive terminal interface.
+- 📦 Organize tools into a clean and maintainable architecture.
+- 🚀 Make cybersecurity workflows more efficient.
 
-- 🔍 Reconnaissance automation.
-- ⚙️ Python-based tooling.
-- 🖥️ Terminal User Interface.
-- 🧩 Modular and maintainable architecture.
-
-*More updates coming soon!*
-
-\</div>
+*Currently under development.*
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-\<br>\<br>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-\</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🧠 My Developer Mindset
 
-\<div align="center">
-
-|    🔍 Learn   |    🛠️ Build    | 🧪 Experiment | 🚀 Improve |
-| :-----------: | :-------------: | :-----------: | :--------: |
+| 🔍 Learn | 🛠️ Build | 🧪 Experiment | 🚀 Improve |
+|:---:|:---:|:---:|:---:|
 | Keep learning | Create projects | Explore ideas | Never stop |
-
-\</div>
 
 > "The expert in anything was once a beginner."
 
@@ -148,60 +118,36 @@ Building a practical cybersecurity and reconnaissance tool with a terminal-orien
 
 ## 🐧 Beyond Coding
 
-\<div align="center">
+![Workspace](https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true)
 
-\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png)" width="100" alt="Linux Penguin"/>
-
-\</div>
-
-- Exploring Linux and customizing my Arch Linux environment.
-- Learning how web applications work and how to secure them.
+- Exploring Arch Linux and the Linux ecosystem.
+- Learning how web applications work.
+- Exploring cybersecurity and penetration testing.
 - Building practical Python projects.
-- Exploring cybersecurity concepts and techniques.
-- Improving my engineering and problem-solving skills.
+- Improving engineering and problem-solving skills.
 
 ---
 
 ## 📬 Contact Me
 
-\<div align="center">
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/249962625645)
 
-\<a href="[https://wa.me/249962625645](https://wa.me/249962625645)">
-\<img src="[https://img.shields.io/badge/WhatsApp-+249962625645-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-+249962625645-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/>
-\</a>
+**WhatsApp:** +249 962 625 645
 
-\<br>\<br>
-
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
-\<img src="[https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-
-\<br>\<br>
-
-**📱 WhatsApp:** +249 962 625 645
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
 
 ## 🤍 My Key to Success
 
-\<div align="center">
-
 ### مفتاح النجاح كثرة الصلاة على النبي المصباح ﷺ
 
-\<br>
-
-\<img src="[https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png)" width="90" alt="Star"/>
-
-\<br>
+![Star](https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png)
 
 **Keep Learning • Keep Building • Never Give Up**
 
-\<br>
+---
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00D9FF\&height=100\&section=footer)" width="100%" alt="Footer"/>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer)
 
-*Made with ❤️ by Almujtaba*
-
-\</div>
+**Made with ❤️ by Almujtaba**
